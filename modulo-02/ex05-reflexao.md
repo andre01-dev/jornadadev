@@ -1,0 +1,2 @@
+Por que dizemos que “o computador não erra”? O que isso implica para quem programa?
+Resposta: O computador só faz o que mandamos, sem pensar por conta própria. Se algo dá errado, o erro é do algoritmo (ou de quem programou), não da máquina. Por isso, quem programa precisa pensar com cuidado e testar bem antes de confiar no resultado.
